@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Symuality
 
 Ryan Dalton's personal homepage at [symuality.com](https://www.symuality.com).

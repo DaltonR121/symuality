@@ -14,7 +14,7 @@ one is personal and lives under `DaltonR121`, not the Mosaic-Ridge org.
 
 ## Stack
 
-Follows the global Next.js defaults in `/Projects/CLAUDE.md`. Deviations and
+Follows the global Next.js defaults in `~/Projects/_shared/stack-nextjs.md`. Deviations and
 specifics:
 
 - Next.js 16 (App Router), React 19, TypeScript strict, Tailwind CSS v4
@@ -131,8 +131,8 @@ together, never one without the other.
 
 Unlike the client sites, this project has **no GA4, no Search Console
 verification file, and no Vercel Analytics**. The home page and the RSS route
-both say so in as many words. The global "analytics on client sites" section of
-`/Projects/CLAUDE.md` does not apply here. Do not add tracking without Ryan
+both say so in as many words. The shared client-site analytics rules in
+`~/Projects/_shared/client-sites.md` do not apply here. Do not add tracking without Ryan
 asking for it directly.
 
 ### Testing
